@@ -1,0 +1,23 @@
+# Never publish local/vendor firmware or generated binaries and backups
+*.bin
+*.hex
+*.elf
+*.exe
+*.dll
+*.o
+*.a
+*.zip
+*.rar
+*.7z
+*.dfu
+*.uf2
+*.pdb
+*.log
+*.pem
+*.key
+.env*
+__pycache__/
+local-*/
+build/
+.zig-cache/
+zig-out/
