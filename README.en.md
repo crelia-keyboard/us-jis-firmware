@@ -2,7 +2,7 @@
 
 Firmware-side US key legends on a Windows PC configured for a Japanese (JIS 106/109) keyboard. No host-side remapping program is required.
 
-**Source-only experimental release. There are no downloadable vendor or modified firmware images, flash dumps, or flashing executables in this repository.** The local builder refuses any unrecognized input. Read [Safety](docs/SAFETY.md), [Build guide](docs/BUILD.md), and [Japanese README](README.ja.md) before using it.
+**Source-only experimental release. There are no downloadable vendor or modified firmware images, flash dumps, or flashing executables in this repository.** The local builder refuses any unrecognized input. Read [Safety](docs/SAFETY.md), [Build guide](docs/BUILD.md), and [Japanese README](README.md) before using it.
 
 ## Why?
 
